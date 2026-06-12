@@ -1,0 +1,339 @@
+.aboutclg{
+    max-width: 1400px;
+    background-color: #fff;
+    margin: 10px auto;
+    padding: 20px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+@media(max-width:1200px){
+    .aboutclg{
+        grid-template-columns: 1fr;
+        margin-top: 100px;
+    }
+}
+.aboclghead{
+    
+    grid-column: 1 / -1;
+    text-align: center;
+    background-color: #2b6cb0;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 25px;
+}
+.aboclgleft{
+    display: grid;
+    gap: 15px;
+    
+}
+.leftItem{
+    background-color: #f1f1f1;
+    color: #2b6cb0;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.leftItem i{
+    font-size: 28px;
+    background-color: #e6f0fa;
+    color: #2b6cb0;
+    
+}
+.icon:hover{
+    font-size: 30px;
+    background-color: #2b6cb0;
+    color: #fff;
+    border-radius: 50%;
+    
+   
+}
+.aboclgright{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.aboclgright p{
+    background-color: #f7f7f9;
+    padding: 15px 20px;
+    border-radius: 5px;
+    line-height: 1.5;
+    font-size: 16px;
+}
+.edufous{
+    background-color: #2b6cb0;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: 500;
+    text-align: center;
+}
+.fouslist{
+    list-style: none;
+    margin-top: 10px;  
+
+}
+.fouslist li{
+    font-size: 17px;
+    
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 8px;
+    
+}
+.fouslist i{
+    color: #2b6cb0;
+    font-size: 20px;
+    background-color: #e6f0fa;
+    border-radius: 50%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+}
+
+/* University Offer Course */
+
+.couoffer{
+    max-width: 1200px;
+    margin: 50px auto;
+    background-color: #2b6cb0;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    color: #fff;
+}
+.offerhead{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.offerhead i{
+    font-size: 28px;
+    color: #f2b705;
+}
+.offerhead h1{
+    background-color: #1565c0;
+    color: #f2b705;
+    padding: 10px 20px;
+    font-size: 25px;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+@media(max-width:768px){
+    .offerhead h1{
+        font-size: 18px;
+    }
+}
+
+.offerhead h2{
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #e0e0e0;
+}
+.offercontain{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    /* flex-wrap: wrap; */
+
+}
+@media(max-width:1024px){
+    .offercontain{
+        flex-direction: column;
+        align-items: center;
+       
+    }
+}
+.course{
+    background-color: #fff;
+    padding: 25px;
+    color: rgb(55, 54, 54);
+    border-radius: 10px;
+    min-width: 300px;
+    max-width: 500px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    
+}
+.course h3{
+    margin-top: 0;
+    font-size: 19px;
+}
+.intake{
+    margin-top: 15px;
+    font-weight: bold;
+    color: #c0392b;
+}
+.subtitle{
+    margin: 10px 0;
+    font-weight: bold;
+    font-size: 15px;
+}
+.couoffer ul{
+    padding-left: 20px;
+}
+.couoffer ul li{
+    margin: 5px 0;
+}
+
+/* keyHight */
+
+
+.keyhight{
+    background-color: #fff;
+    padding: 50px;
+    max-width: 1200px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+    margin: 50px auto;
+    width: 95%;
+    border-radius: 20px;
+}
+.keyhight h2{
+    font-size: 25px;
+    color: #0A3251;
+}
+.keyhight ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    list-style: none;
+    margin-top: 30px;
+}
+.keyhight ul li{
+    background: #F5F9F2;
+    padding: 25px;
+    border-left: 6px solid #D0A600;
+    border-radius: 12px;
+    display: flex;
+
+}
+.highttext{
+    margin-left: 20px;
+}
+.keyicon{
+    display: flex;
+}
+.keyicon i{
+    color: #f2b705;
+    font-size: 22px;
+    background-color: #fff;
+    width: 50px;
+    padding: 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+
+/* Why Choose */
+.whychoose{
+    display: flex;
+    flex-wrap: wrap;
+    width: 90%;
+    background-color: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+    margin: 80px auto;
+}
+
+@media(max-width:1024px){
+    .whychoose{
+        flex-direction: column;
+        width: 95%;
+        align-items: center;
+        padding: 50px;
+    }
+}
+
+.imgs{
+   flex: 1 1 500px;
+    padding: 25px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.row1 {
+    display: flex;
+    gap: 15px;  
+
+    }
+.row1 :nth-child(1){
+    flex: 2;
+    height: 300px;    
+    border-radius: 10px;
+}
+.row1 :nth-child(2){
+    flex: 1;
+    height: 150px;
+    border-radius: 10px;
+}
+.imgs2{
+    display: flex;
+    gap: 15px;
+    
+}
+.imgs2 img:nth-child(1){
+    flex: 1;
+    height: 150px;
+    border-radius: 10px;
+}
+.imgs2 img:nth-child(3){
+    flex: 1;
+    height: 150px;
+    border-radius: 10px;
+}
+.imgs2 img:nth-child(2){
+    flex: 1.5;
+    height: 300px;
+    border-radius: 10px;
+}
+.containeer{
+    width: 450px;
+    padding: 40px;
+    box-sizing: border-box;
+}
+.containeer i{
+    color: #f2b705;
+    min-width: 25px;
+    font-size: 20px;
+}
+.containeer h1{
+    color: #0A3251;
+    font-size: 32px;
+    font-weight: 700;
+}
+.containeer h2{
+    color: #D0A600;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 5px 0 20px 0;
+
+}
+.containeer p{
+    color: #333;
+    font-size: 19px;
+    margin-bottom: 20px;
+
+}
+.containeer ul{
+    list-style: none;
+}
+.containeer ul li{
+    margin-bottom: 15px;
+}
+.containeer li span{
+  color: #333;
+  line-height: 1.7;
+}

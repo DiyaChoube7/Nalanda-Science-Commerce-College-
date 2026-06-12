@@ -1,0 +1,51 @@
+
+.stuList{
+    height: 600px;
+    border-radius: 10px;
+    overflow-y: auto;
+}
+
+table{
+    width: 75%;
+    border-collapse: collapse;
+    margin: auto;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 20px;
+}
+
+
+thead{
+    display: table-header-group;
+    vertical-align: middle;
+    border-color: gray;
+    border-spacing: 2px;
+    font-weight: bold;
+    
+        
+}
+thead th{
+    position: sticky;
+    top: 0;
+    background-color: #2b6cb0;
+    color: #fff;
+    z-index: 1;
+   }
+th ,td{
+    padding: 12px;
+    border: 1px solid #ccc; 
+    text-align: center;
+}
+tbody{
+    display: table-row-group;
+    vertical-align: middle;
+}
+tbody tr:nth-child(odd){
+    background-color: #eef5ff;
+}
+tbody tr:nth-child(even){
+    background-color: #ffffff;
+}
+
+
+
+
